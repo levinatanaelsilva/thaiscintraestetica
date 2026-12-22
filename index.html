@@ -63,8 +63,9 @@ h2 em{color:var(--dourado)}
 .sobre{background:var(--branco)}
 .sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
 .sobre-foto{background:linear-gradient(160deg,var(--verde2),var(--verde));border-radius:24px;padding:44px 34px;color:var(--creme);text-align:center}
-.sobre-foto img{width:132px;height:132px;object-fit:cover;object-position:50% 10%;border-radius:50%;border:3px solid var(--dourado2);margin-bottom:18px}
-.sobre-foto h3{font-weight:normal;font-size:1.6rem}
+.sobre-foto .foto-perfil{width:132px;height:132px;object-fit:cover;object-position:50% 10%;border-radius:50%;border:3px solid var(--dourado2);margin-bottom:18px}
+/* Logo oficial dourado sobre o verde escuro do card: contraste bom sem recolorir. O logo ja traz nome e Estetica e Cosmetologia, entao nao repetir em texto. */
+.sobre-foto .sobre-logo{display:block;width:min(280px,92%);height:auto;object-fit:contain;margin:2px auto 4px}
 .sobre-foto p{font-family:-apple-system,sans-serif;color:#cfdacf;font-size:.95rem;margin-top:6px}
 .numeros{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px;text-align:center}
 .numeros div{background:var(--creme);border-radius:16px;padding:20px 8px}
@@ -202,9 +203,9 @@ footer a:hover{color:var(--dourado2)}
 <section class="sobre" id="sobre">
   <div class="wrap sobre-grid">
     <div class="sobre-foto">
-      <img src="assets/foto-hero.jpg" alt="Foto de Thais Cintra" loading="lazy">
-      <h3>Thais Cintra</h3>
-      <p>Estética e Cosmetologia<br>Guariba SP</p>
+      <img class="foto-perfil" src="assets/foto-hero.jpg" alt="Foto de Thais Cintra" loading="lazy">
+      <img class="sobre-logo" src="assets/logo.png" alt="Thais Cintra Estética e Cosmetologia" loading="lazy">
+      <p>Guariba SP</p>
     </div>
     <div>
       <p class="kicker">Sobre a clínica</p>
