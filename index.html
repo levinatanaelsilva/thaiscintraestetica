@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thais Cintra Estética | Estética Avançada em Guariba SP</title>
+<meta name="description" content="Estética avançada em Guariba SP. Tratamentos faciais e corporais, pós operatório, Ultraformer, Lavieen e depilação a laser. Agende pelo WhatsApp.">
+<style>
+:root{
+  --verde:#12352b; --verde2:#1b4a3a; --creme:#f7f1e6; --creme2:#efe4d2;
+  --dourado:#c49a4a; --dourado2:#e3c98a; --texto:#26302b; --suave:#68736c; --branco:#fffdf8;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',serif;color:var(--texto);background:var(--creme);line-height:1.6}
+.sans,nav a,.btn,.tag,.card p,.passo p,.faq p,footer,.mini{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding-left:32px;padding-right:32px}
+/* Cabecalho verde escuro: o logo oficial e dourado e transparente, e sobre o creme o contraste ficava fraco. Sobre o verde ele le bem sem recolorir nem deformar. */
+header{position:sticky;top:0;z-index:50;background:rgba(18,53,43,.97);backdrop-filter:blur(8px);border-bottom:1px solid rgba(227,201,138,.35)}
+nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:10px 0;gap:16px}
+.logo{grid-column:2;grid-row:1;justify-self:center;display:flex;align-items:center;flex-shrink:0}
+/* Logo oficial sozinho no topo: o arquivo ja traz o nome escrito, entao nao colocar texto nem monograma ao lado. */
+.logo-img{height:64px;width:auto;max-width:280px;object-fit:contain;display:block}
+.links{grid-column:1;grid-row:1;justify-self:start;display:flex;gap:22px;font-size:.92rem;color:var(--creme);flex-wrap:wrap}
+.links a:hover{color:var(--dourado2)}
+.btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:600;font-size:.98rem;transition:.25s;border:1px solid transparent}
+.btn-ouro{background:linear-gradient(135deg,var(--dourado),#a87f35);color:#fff;box-shadow:0 10px 24px rgba(164,127,53,.35)}
+.btn-ouro:hover{transform:translateY(-2px)}
+.btn-linha{border-color:var(--verde);color:var(--verde)}
+.btn-linha:hover{background:var(--verde);color:var(--creme)}
+.btn-nav{grid-column:3;grid-row:1;justify-self:end;padding:10px 20px;font-size:.9rem;white-space:nowrap}
+.hero{background:radial-gradient(900px 500px at 85% -10%,#2a6350 0%,transparent 60%),linear-gradient(160deg,var(--verde) 0%,var(--verde2) 100%);color:var(--creme);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding-top:88px;padding-bottom:96px}
+.tag{display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--dourado2);border:1px solid rgba(227,201,138,.5);padding:7px 16px;border-radius:999px;margin-bottom:22px}
+h1{font-size:clamp(2.4rem,5.4vw,4rem);line-height:1.12;font-weight:normal}
+h1 em{color:var(--dourado2)}
+.hero p.lead{font-family:-apple-system,sans-serif;font-size:1.12rem;color:#d9e2da;margin:22px 0 32px;max-width:34rem}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero .btn-linha{border-color:rgba(247,241,230,.6);color:var(--creme)}
+.hero .btn-linha:hover{background:var(--creme);color:var(--verde)}
+.hero-foto{position:relative;justify-self:center}
+.hero-foto{width:min(360px,100%);aspect-ratio:4/5;border-radius:999px 999px 24px 24px;border:1px solid rgba(227,201,138,.65);background:var(--verde2);overflow:hidden}
+/* Foto oficial em alta resolucao: corte pelo topo para preservar rosto e mao. */
+.hero-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 16%;display:block}
+.hero-foto::after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid rgba(227,201,138,.45);border-radius:999px 999px 24px 24px;z-index:-1}
+.selo{position:absolute;z-index:2;left:50%;transform:translateX(-50%);bottom:34px;width:max-content;max-width:calc(100% - 32px);text-align:center;background:var(--branco);color:var(--verde);border-radius:16px;padding:14px 18px;box-shadow:0 16px 34px rgba(0,0,0,.28);font-family:-apple-system,sans-serif}
+.selo b{display:block;font-size:1.05rem}
+.selo span{font-size:.82rem;color:var(--suave)}
+.faixa{background:var(--dourado);color:#fff;padding:14px 0;font-family:-apple-system,sans-serif;font-size:.92rem;letter-spacing:.06em;text-align:center}
+section{padding:84px 0}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:normal;color:var(--verde);line-height:1.2}
+h2 em{color:var(--dourado)}
+.kicker{font-family:-apple-system,sans-serif;font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:var(--dourado);margin-bottom:12px}
+.sub{font-family:-apple-system,sans-serif;color:var(--suave);max-width:42rem;margin-top:14px;font-size:1.05rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.card{background:var(--branco);border:1px solid #e8dcc4;border-radius:20px;padding:30px 26px;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(18,53,43,.12)}
+.icone{width:52px;height:52px;border-radius:50%;background:var(--creme2);display:flex;align-items:center;justify-content:center;font-size:1.45rem;margin-bottom:18px}
+.card h3{font-weight:normal;font-size:1.3rem;color:var(--verde);margin-bottom:8px}
+.card p{color:var(--suave);font-size:.95rem}
+.card a{display:inline-block;margin-top:16px;font-family:-apple-system,sans-serif;font-weight:600;font-size:.9rem;color:var(--dourado)}
+.sobre{background:var(--branco)}
+.sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.sobre-foto{background:linear-gradient(160deg,var(--verde2),var(--verde));border-radius:24px;padding:44px 34px;color:var(--creme);text-align:center}
+.sobre-foto img{width:132px;height:132px;object-fit:cover;object-position:50% 10%;border-radius:50%;border:3px solid var(--dourado2);margin-bottom:18px}
+.sobre-foto h3{font-weight:normal;font-size:1.6rem}
+.sobre-foto p{font-family:-apple-system,sans-serif;color:#cfdacf;font-size:.95rem;margin-top:6px}
+.numeros{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px;text-align:center}
+.numeros div{background:var(--creme);border-radius:16px;padding:20px 8px}
+.numeros b{display:block;font-size:1.5rem;color:var(--verde);font-weight:normal}
+.numeros span{font-family:-apple-system,sans-serif;font-size:.8rem;color:var(--suave)}
+.destaques{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px}
+.destaque{border-radius:24px;padding:40px 34px;color:var(--creme)}
+.destaque.verde{background:linear-gradient(150deg,var(--verde2),var(--verde))}
+.destaque.claro{background:linear-gradient(150deg,#e9dcc2,#dcc69c);color:var(--verde)}
+.destaque h3{font-weight:normal;font-size:1.7rem;margin-bottom:12px}
+.destaque p{font-family:-apple-system,sans-serif;opacity:.92}
+.destaque .btn{margin-top:24px}
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px}
+.tile{position:relative;border-radius:18px;aspect-ratio:1/1;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;overflow:hidden;transition:.25s;border:1px solid rgba(196,154,74,.35)}
+.tile:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(18,53,43,.20)}
+.tile::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 12%,rgba(227,201,138,.55),transparent 42%)}
+.tile>*{position:relative}
+.tile .play{position:absolute;top:16px;right:16px;width:38px;height:38px;border-radius:50%;background:rgba(255,253,248,.92);color:var(--verde);display:flex;align-items:center;justify-content:center;font-size:.85rem;font-family:-apple-system,sans-serif}
+.tile span{font-family:-apple-system,sans-serif;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;opacity:.9}
+.tile h3{font-weight:normal;font-size:1.28rem;line-height:1.28;margin-top:6px}
+.tile small{font-family:-apple-system,sans-serif;font-size:.82rem;margin-top:10px;color:var(--dourado2);font-weight:600}
+.t1{background:linear-gradient(165deg,#2a6350,#12352b)}
+.t2{background:linear-gradient(165deg,#c49a4a,#7c5a1e)}
+.t3{background:linear-gradient(165deg,#1b4a3a,#0d2a21)}
+.t4{background:linear-gradient(165deg,#8a6a35,#4d3a17)}
+.t5{background:linear-gradient(165deg,#3d7a63,#173f31)}
+.t6{background:linear-gradient(165deg,#a87f35,#5f4718)}
+.galeria-cta{text-align:center;margin-top:28px}
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.passo{text-align:center;padding:10px 18px}
+.passo b{display:inline-flex;width:56px;height:56px;border-radius:50%;border:1px solid var(--dourado);color:var(--dourado);align-items:center;justify-content:center;font-size:1.3rem;font-weight:normal;margin-bottom:16px;background:var(--branco)}
+.passo h3{font-weight:normal;color:var(--verde);font-size:1.25rem;margin-bottom:8px}
+.passo p{color:var(--suave);font-size:.95rem}
+.cta{background:radial-gradient(800px 420px at 15% 0%,#2a6350 0%,transparent 55%),linear-gradient(160deg,var(--verde),var(--verde2));color:var(--creme);text-align:center;border-radius:28px;padding:64px 30px}
+.cta h2{color:var(--creme)}
+.cta p{font-family:-apple-system,sans-serif;color:#d9e2da;margin:16px auto 30px;max-width:34rem}
+.faq{max-width:760px;margin:40px auto 0}
+.faq details{background:var(--branco);border:1px solid #e8dcc4;border-radius:16px;padding:20px 24px;margin-bottom:14px}
+.faq summary{cursor:pointer;font-size:1.08rem;color:var(--verde)}
+.faq p{color:var(--suave);margin-top:10px;font-size:.96rem}
+footer{background:var(--verde);color:#cfdacf;padding:54px 0 34px;font-size:.94rem}
+.rodape{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:36px}
+footer h4{color:var(--creme);font-weight:normal;font-size:1.15rem;margin-bottom:14px}
+footer a:hover{color:var(--dourado2)}
+.mini{border-top:1px solid rgba(247,241,230,.18);margin-top:38px;padding-top:20px;font-size:.82rem;color:#9db3a6;text-align:center}
+.flutuante{position:fixed;right:20px;bottom:20px;z-index:60;background:#25d366;color:#fff;font-family:-apple-system,sans-serif;font-weight:700;padding:15px 24px;border-radius:999px;box-shadow:0 14px 30px rgba(0,0,0,.28)}
+@media(max-width:900px){
+  .links{display:none}
+  .hero-grid,.sobre-grid,.destaques{grid-template-columns:1fr}
+  .grid,.passos{grid-template-columns:1fr 1fr}
+  .galeria{grid-template-columns:repeat(3,1fr);gap:10px}
+  .rodape{grid-template-columns:1fr}
+  section{padding:60px 0}
+}
+@media(max-width:560px){
+  .wrap{padding-left:24px;padding-right:24px}
+  .hero-grid{padding-top:56px;padding-bottom:72px;gap:40px}
+  .grid,.passos,.numeros{grid-template-columns:1fr}
+  .galeria{grid-template-columns:repeat(2,1fr)}
+  .tile{padding:16px}
+  .tile h3{font-size:1.05rem}
+  .btn-nav{display:none}
+  .logo-img{height:54px;max-width:230px}
+  .selo{bottom:24px;padding:12px 14px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <!-- Logo oficial sozinho, sem texto ao lado: o arquivo ja traz o nome escrito. -->
+      <a class="logo" href="#" aria-label="Thais Cintra Estética e Cosmetologia"><img class="logo-img" src="assets/logo.png" alt="Thais Cintra Estética e Cosmetologia"></a>
+      <div class="links">
+        <a href="#servicos">Tratamentos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <a class="btn btn-ouro btn-nav" href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20da%20cl%C3%ADnica%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar avaliação</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag">Guariba SP</span>
+      <h1>Realce a sua beleza com <em>cuidado de verdade</em></h1>
+      <p class="lead">Tratamentos faciais e corporais, pós operatório e tecnologias como Ultraformer, Lavieen e depilação a laser, em um atendimento pensado para você se sentir bem em cada detalhe.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-ouro" href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20da%20cl%C3%ADnica%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="btn btn-linha" href="#servicos">Ver tratamentos</a>
+      </div>
+    </div>
+    <figure class="hero-foto">
+      <img src="assets/foto-hero.jpg" alt="Thais Cintra, especialista em estética avançada" width="798" height="1200">
+      <a class="selo" href="https://www.instagram.com/thaiscintraestetica" target="_blank" rel="noopener"><b>@thaiscintraestetica</b><span>Veja resultados e bastidores no Instagram</span></a>
+    </figure>
+  </div>
+</div>
+
+<div class="faixa">Ultraformer &nbsp;·&nbsp; Lavieen &nbsp;·&nbsp; Depilação a Laser &nbsp;·&nbsp; Bioestimulador &nbsp;·&nbsp; Criofrequência &nbsp;·&nbsp; SPA</div>
+
+<section id="servicos">
+  <div class="wrap">
+    <p class="kicker">Tratamentos</p>
+    <h2>Cuidado completo para <em>rosto e corpo</em></h2>
+    <p class="sub">Cada atendimento começa com uma conversa para entender o que você procura e indicar o caminho mais adequado para o seu momento.</p>
+    <div class="grid">
+      <div class="card"><div class="icone">✨</div><h3>Tratamentos faciais</h3><p>Limpeza de pele e cuidados para deixar a pele limpa, leve e radiante, com rotina indicada para o seu tipo de pele.</p><a href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20os%20tratamentos%20faciais." target="_blank" rel="noopener">Perguntar no WhatsApp →</a></div>
+      <div class="card"><div class="icone">🌿</div><h3>Tratamentos corporais</h3><p>Protocolos corporais e massagens voltados ao bem estar, ao contorno e à sensação de leveza no dia a dia.</p><a href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20os%20tratamentos%20corporais." target="_blank" rel="noopener">Perguntar no WhatsApp →</a></div>
+      <div class="card"><div class="icone">🤍</div><h3>Pós operatório</h3><p>Acompanhamento cuidadoso no período de recuperação, com atenção a cada etapa do seu processo.</p><a href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20p%C3%B3s%20operat%C3%B3rio." target="_blank" rel="noopener">Perguntar no WhatsApp →</a></div>
+      <div class="card"><div class="icone">💫</div><h3>Ultraformer e HIPRO</h3><p>Tecnologias voltadas à firmeza e ao contorno, para quem busca uma aparência mais revitalizada.</p><a href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20Ultraformer%20e%20HIPRO." target="_blank" rel="noopener">Perguntar no WhatsApp →</a></div>
+      <div class="card"><div class="icone">🌸</div><h3>Lavieen</h3><p>Tecnologia a laser para o cuidado com a pele, muito procurada por quem quer renovar o viço do rosto.</p><a href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Lavieen." target="_blank" rel="noopener">Perguntar no WhatsApp →</a></div>
+      <div class="card"><div class="icone">☀️</div><h3>Depilação a laser</h3><p>Praticidade para a sua rotina, com atendimento acolhedor do início ao fim do protocolo.</p><a href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20depila%C3%A7%C3%A3o%20a%20laser." target="_blank" rel="noopener">Perguntar no WhatsApp →</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="galeria">
+  <div class="wrap">
+    <p class="kicker">No Instagram</p>
+    <h2>Últimos posts da <em>clínica</em></h2>
+    <p class="sub">Toque em um cartão para abrir o post no perfil oficial e ver resultados, bastidores e novidades de perto.</p>
+    <div class="galeria">
+      <a class="tile t1" href="https://www.instagram.com/reel/DgxSYQJCVGB/" target="_blank" rel="noopener" aria-label="Abrir post no Instagram: Um mimo exclusivo para viver"><span class="play" aria-hidden="true">▶</span><span>Cintra Glow Club</span><h3>Um mimo exclusivo para viver</h3><small>Reel · dezembro de 2026 · Ver no Instagram ↗</small></a>
+      <a class="tile t2" href="https://www.instagram.com/reel/Dgthfh0MBev/" target="_blank" rel="noopener" aria-label="Abrir post no Instagram: Uma nova experiência de beleza"><span class="play" aria-hidden="true">▶</span><span>Cintra Glow Club</span><h3>Uma nova experiência de beleza</h3><small>Reel · dezembro de 2026 · Ver no Instagram ↗</small></a>
+      <a class="tile t3" href="https://www.instagram.com/reel/Dgp17_viraP/" target="_blank" rel="noopener" aria-label="Abrir post no Instagram: Cuidado como parte da rotina"><span class="play" aria-hidden="true">▶</span><span>Autocuidado</span><h3>Cuidado como parte da rotina</h3><small>Reel · dezembro de 2026 · Ver no Instagram ↗</small></a>
+      <a class="tile t4" href="https://www.instagram.com/reel/DgncPnMCiVq/" target="_blank" rel="noopener" aria-label="Abrir post no Instagram: Algo novo está chegando"><span class="play" aria-hidden="true">▶</span><span>Novidade na clínica</span><h3>Algo novo está chegando</h3><small>Reel · dezembro de 2026 · Ver no Instagram ↗</small></a>
+      <a class="tile t5" href="https://www.instagram.com/reel/DfndACqC7P9/" target="_blank" rel="noopener" aria-label="Abrir post no Instagram: Conheça o Sonofocus"><span class="play" aria-hidden="true">▶</span><span>Tecnologia corporal</span><h3>Conheça o Sonofocus</h3><small>Reel · novembro de 2026 · Ver no Instagram ↗</small></a>
+      <a class="tile t6" href="https://www.instagram.com/reel/De13EXGx0Hy/" target="_blank" rel="noopener" aria-label="Abrir post no Instagram: Conversa, cuidado e prevenção"><span class="play" aria-hidden="true">▶</span><span>Outubro Rosa</span><h3>Conversa, cuidado e prevenção</h3><small>Reel · outubro de 2026 · Ver no Instagram ↗</small></a>
+    </div>
+    <p class="galeria-cta"><a class="btn btn-linha" href="https://www.instagram.com/thaiscintraestetica" target="_blank" rel="noopener">Ver o perfil completo</a></p>
+  </div>
+</section>
+
+<section class="sobre" id="sobre">
+  <div class="wrap sobre-grid">
+    <div class="sobre-foto">
+      <img src="assets/foto-hero.jpg" alt="Foto de Thais Cintra" loading="lazy">
+      <h3>Thais Cintra</h3>
+      <p>Estética e Cosmetologia<br>Guariba SP</p>
+    </div>
+    <div>
+      <p class="kicker">Sobre a clínica</p>
+      <h2>Um cantinho feito para você <em>se cuidar</em></h2>
+      <p class="sub">A clínica nasceu do desejo de realçar a beleza de cada cliente com técnica, carinho e atenção aos detalhes. Aqui, autocuidado não é luxo: é parte da rotina de quem quer se sentir bem consigo mesma.</p>
+      <p class="sub">Além dos tratamentos em cabine, a Thais também desenvolveu a linha facial Ara Skin e criou o Cintra Glow Club, uma experiência exclusiva para transformar o cuidado com a pele e com o corpo em hábito mensal.</p>
+      <div class="numeros">
+        <div><b>3 mil+</b><span>seguidores no Instagram</span></div>
+        <div><b>181</b><span>publicações no perfil</span></div>
+        <div><b>Guariba</b><span>atendimento na cidade</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experiencia">
+  <div class="wrap">
+    <p class="kicker">Experiência</p>
+    <h2>Muito além de <em>uma sessão</em></h2>
+    <div class="destaques">
+      <div class="destaque verde">
+        <h3>Cintra Glow Club</h3>
+        <p>Um clube de estética pensado para mulheres que querem cuidar da pele, do corpo e da autoestima todos os meses, com experiências exclusivas e mimos especiais para as participantes.</p>
+        <a class="btn btn-ouro" href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Quero%20conhecer%20o%20Cintra%20Glow%20Club." target="_blank" rel="noopener">Quero conhecer</a>
+      </div>
+      <div class="destaque claro">
+        <h3>Linha facial Ara Skin</h3>
+        <p>Espuma de limpeza, hidratante de hidratação profunda e sérum nutritivo: três passos simples para levar o cuidado da clínica para a sua casa, todos os dias.</p>
+        <a class="btn btn-linha" href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20linha%20Ara%20Skin." target="_blank" rel="noopener">Saber mais</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <p class="kicker" style="text-align:center">Como funciona</p>
+    <h2 style="text-align:center">Agendar é <em>simples</em></h2>
+    <div class="passos">
+      <div class="passo"><b>1</b><h3>Chame no WhatsApp</h3><p>Conte o que você procura e tire suas dúvidas com a equipe da clínica.</p></div>
+      <div class="passo"><b>2</b><h3>Faça sua avaliação</h3><p>Na avaliação, vocês definem juntas o tratamento mais indicado para você.</p></div>
+      <div class="passo"><b>3</b><h3>Comece seu cuidado</h3><p>Agende suas sessões e acompanhe sua evolução com todo o suporte da clínica.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="cta" id="contato">
+      <h2>Pronta para se cuidar?</h2>
+      <p>Chame agora no WhatsApp e agende sua avaliação. A clínica fica na Rua dos Fabrícios, 47, em Guariba SP.</p>
+      <a class="btn btn-ouro" href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20da%20cl%C3%ADnica%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+    </div>
+    <div class="faq">
+      <details><summary>Onde fica a clínica?</summary><p>Na Rua dos Fabrícios, 47, em Guariba SP. Se precisar de referência para chegar, é só pedir no WhatsApp.</p></details>
+      <details><summary>Como faço para agendar?</summary><p>É só chamar no WhatsApp (16) 99199-8840, contar o que você procura e combinar o melhor horário com a equipe.</p></details>
+      <details><summary>Não sei qual tratamento é ideal para mim. E agora?</summary><p>Sem problema. Na avaliação, a equipe entende o seu objetivo e indica o caminho mais adequado para o seu momento.</p></details>
+      <details><summary>Posso acompanhar novidades e resultados?</summary><p>Sim. No Instagram @thaiscintraestetica você vê bastidores, tecnologias novas e as experiências do Cintra Glow Club.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="rodape">
+      <div>
+        <h4>Thais Cintra Estética</h4>
+        <p>Estética avançada em Guariba SP. Tratamentos faciais e corporais, pós operatório, Ultraformer, Lavieen e depilação a laser.</p>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <p><a href="https://wa.me/5516991998840" target="_blank" rel="noopener">WhatsApp (16) 99199-8840</a><br>
+        <a href="mailto:thaiscintraestetica@gmail.com">thaiscintraestetica@gmail.com</a><br>
+        <a href="https://www.instagram.com/thaiscintraestetica" target="_blank" rel="noopener">@thaiscintraestetica</a></p>
+      </div>
+      <div>
+        <h4>Endereço</h4>
+        <p>Rua dos Fabrícios, 47<br>Guariba SP</p>
+      </div>
+    </div>
+    <p class="mini">Página de exemplo criada para apresentação. Informações retiradas do perfil público da clínica e sujeitas a confirmação.</p>
+  </div>
+</footer>
+
+<a class="flutuante" href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20da%20cl%C3%ADnica%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">WhatsApp</a>
+
+</body>
+</html>
