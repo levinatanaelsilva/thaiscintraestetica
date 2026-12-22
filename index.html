@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Thais Cintra Estética | Estética Avançada em Guariba SP</title>
-<meta name="description" content="Estética avançada em Guariba SP. Tratamentos faciais e corporais, pós operatório, Ultraformer, Lavieen e depilação a laser. Agende pelo WhatsApp.">
+<meta name="description" content="Estética avançada em Guariba SP. Tratamentos faciais e corporais, pós operatório, Ultraformer, Lavieen, Sonofocus e depilação a laser. Agende pelo WhatsApp.">
 <style>
 :root{
   --verde:#12352b; --verde2:#1b4a3a; --creme:#f7f1e6; --creme2:#efe4d2;
@@ -56,10 +56,30 @@ h2 em{color:var(--dourado)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
 .card{background:var(--branco);border:1px solid #e8dcc4;border-radius:20px;padding:30px 26px;transition:.25s}
 .card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(18,53,43,.12)}
+.card-largo{grid-column:1/-1}
 .icone{width:52px;height:52px;border-radius:50%;background:var(--creme2);display:flex;align-items:center;justify-content:center;font-size:1.45rem;margin-bottom:18px}
 .card h3{font-weight:normal;font-size:1.3rem;color:var(--verde);margin-bottom:8px}
 .card p{color:var(--suave);font-size:.95rem}
-.card a{display:inline-block;margin-top:16px;font-family:-apple-system,sans-serif;font-weight:600;font-size:.9rem;color:var(--dourado)}
+.card a{display:inline-block;margin-top:16px;font-family:-apple-system,sans-serif;font-weight:600;font-size:.9rem;color:#8a6a2a}
+/* Cores alternadas dos tratamentos, dentro da paleta da clinica: creme claro, verde escuro e areia dourada.
+   A segunda fileira inverte a ordem para nao virar listra por coluna. Contrastes conferidos acima de 4.5:1. */
+.card-creme{background:var(--branco);border-color:#e8dcc4}
+.card-verde{background:linear-gradient(160deg,var(--verde2),var(--verde));border-color:rgba(227,201,138,.45)}
+.card-verde h3{color:var(--creme)}
+.card-verde p{color:#d9e2da}
+.card-verde a{color:var(--dourado2)}
+.card-verde .icone{background:rgba(227,201,138,.18)}
+.card-areia{background:linear-gradient(160deg,#f3ead8,#e9dcc2);border-color:#dcc69c}
+.card-areia h3{color:var(--verde)}
+.card-areia p{color:#4f5a52}
+.card-areia a{color:#7c5a1e}
+.card-areia .icone{background:rgba(255,253,248,.65)}
+/* Sonofocus em destaque: verde mais fechado, borda dourada e icone dourado. */
+.card-sonofocus{background:radial-gradient(700px 300px at 90% 0%,#2a6350 0%,transparent 55%),linear-gradient(160deg,#173f31,#0d2a21);border:1px solid var(--dourado);box-shadow:0 18px 36px rgba(18,53,43,.18)}
+.card-sonofocus h3{color:var(--dourado2)}
+.card-sonofocus p{color:#e2e9e1}
+.card-sonofocus a{color:var(--dourado2)}
+.card-sonofocus .icone{background:linear-gradient(135deg,var(--dourado),#a87f35);color:#fff}
 .sobre{background:var(--branco)}
 .sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
 .sobre-foto{background:linear-gradient(160deg,var(--verde2),var(--verde));border-radius:24px;padding:44px 34px;color:var(--creme);text-align:center}
@@ -157,7 +177,7 @@ footer a:hover{color:var(--dourado2)}
     <div>
       <span class="tag">Guariba SP</span>
       <h1>Realce a sua beleza com <em>cuidado de verdade</em></h1>
-      <p class="lead">Tratamentos faciais e corporais, pós operatório e tecnologias como Ultraformer, Lavieen e depilação a laser, em um atendimento pensado para você se sentir bem em cada detalhe.</p>
+      <p class="lead">Tratamentos faciais e corporais, pós operatório e tecnologias como Ultraformer, Lavieen, Sonofocus e depilação a laser, em um atendimento pensado para você se sentir bem em cada detalhe.</p>
       <div class="hero-ctas">
         <a class="btn btn-ouro" href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20da%20cl%C3%ADnica%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Chamar no WhatsApp</a>
         <a class="btn btn-linha" href="#servicos">Ver tratamentos</a>
@@ -170,7 +190,7 @@ footer a:hover{color:var(--dourado2)}
   </div>
 </div>
 
-<div class="faixa">Ultraformer &nbsp;·&nbsp; Lavieen &nbsp;·&nbsp; Depilação a Laser &nbsp;·&nbsp; Bioestimulador &nbsp;·&nbsp; Criofrequência &nbsp;·&nbsp; SPA</div>
+<div class="faixa">Sonofocus &nbsp;·&nbsp; Ultraformer &nbsp;·&nbsp; Lavieen &nbsp;·&nbsp; Depilação a Laser &nbsp;·&nbsp; Bioestimulador &nbsp;·&nbsp; Criofrequência &nbsp;·&nbsp; SPA</div>
 
 <section id="servicos">
   <div class="wrap">
@@ -178,12 +198,13 @@ footer a:hover{color:var(--dourado2)}
     <h2>Cuidado completo para <em>rosto e corpo</em></h2>
     <p class="sub">Cada atendimento começa com uma conversa para entender o que você procura e indicar o caminho mais adequado para o seu momento.</p>
     <div class="grid">
-      <div class="card"><div class="icone">✨</div><h3>Tratamentos faciais</h3><p>Limpeza de pele e cuidados para deixar a pele limpa, leve e radiante, com rotina indicada para o seu tipo de pele.</p><a href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20os%20tratamentos%20faciais." target="_blank" rel="noopener">Perguntar no WhatsApp →</a></div>
-      <div class="card"><div class="icone">🌿</div><h3>Tratamentos corporais</h3><p>Protocolos corporais e massagens voltados ao bem estar, ao contorno e à sensação de leveza no dia a dia.</p><a href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20os%20tratamentos%20corporais." target="_blank" rel="noopener">Perguntar no WhatsApp →</a></div>
-      <div class="card"><div class="icone">🤍</div><h3>Pós operatório</h3><p>Acompanhamento cuidadoso no período de recuperação, com atenção a cada etapa do seu processo.</p><a href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20p%C3%B3s%20operat%C3%B3rio." target="_blank" rel="noopener">Perguntar no WhatsApp →</a></div>
-      <div class="card"><div class="icone">💫</div><h3>Ultraformer e HIPRO</h3><p>Tecnologias voltadas à firmeza e ao contorno, para quem busca uma aparência mais revitalizada.</p><a href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20Ultraformer%20e%20HIPRO." target="_blank" rel="noopener">Perguntar no WhatsApp →</a></div>
-      <div class="card"><div class="icone">🌸</div><h3>Lavieen</h3><p>Tecnologia a laser para o cuidado com a pele, muito procurada por quem quer renovar o viço do rosto.</p><a href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Lavieen." target="_blank" rel="noopener">Perguntar no WhatsApp →</a></div>
-      <div class="card"><div class="icone">☀️</div><h3>Depilação a laser</h3><p>Praticidade para a sua rotina, com atendimento acolhedor do início ao fim do protocolo.</p><a href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20depila%C3%A7%C3%A3o%20a%20laser." target="_blank" rel="noopener">Perguntar no WhatsApp →</a></div>
+      <div class="card card-creme"><div class="icone">✨</div><h3>Tratamentos faciais</h3><p>Limpeza de pele e cuidados para deixar a pele limpa, leve e radiante, com rotina indicada para o seu tipo de pele.</p><a href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20os%20tratamentos%20faciais." target="_blank" rel="noopener">Perguntar no WhatsApp →</a></div>
+      <div class="card card-verde"><div class="icone">🌿</div><h3>Tratamentos corporais</h3><p>Protocolos corporais e massagens voltados ao bem estar, ao contorno e à sensação de leveza no dia a dia.</p><a href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20os%20tratamentos%20corporais." target="_blank" rel="noopener">Perguntar no WhatsApp →</a></div>
+      <div class="card card-areia"><div class="icone">🤍</div><h3>Pós operatório</h3><p>Acompanhamento cuidadoso no período de recuperação, com atenção a cada etapa do seu processo.</p><a href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20p%C3%B3s%20operat%C3%B3rio." target="_blank" rel="noopener">Perguntar no WhatsApp →</a></div>
+      <div class="card card-areia"><div class="icone">💫</div><h3>Ultraformer e HIPRO</h3><p>Tecnologias voltadas à firmeza e ao contorno, para quem busca uma aparência mais revitalizada.</p><a href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20Ultraformer%20e%20HIPRO." target="_blank" rel="noopener">Perguntar no WhatsApp →</a></div>
+      <div class="card card-verde"><div class="icone">🌸</div><h3>Lavieen</h3><p>Tecnologia a laser para o cuidado com a pele, muito procurada por quem quer renovar o viço do rosto.</p><a href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Lavieen." target="_blank" rel="noopener">Perguntar no WhatsApp →</a></div>
+      <div class="card card-creme"><div class="icone">☀️</div><h3>Depilação a laser</h3><p>Praticidade para a sua rotina, com atendimento acolhedor do início ao fim do protocolo.</p><a href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20depila%C3%A7%C3%A3o%20a%20laser." target="_blank" rel="noopener">Perguntar no WhatsApp →</a></div>
+      <div class="card card-largo card-sonofocus"><div class="icone">✦</div><h3>Novidade: Sonofocus</h3><p>Uma das tecnologias mais atuais da clínica, o aparelho Sonofocus faz parte dos protocolos estéticos oferecidos para quem busca cuidar do corpo com recursos modernos. Na avaliação, a equipe explica como ele pode entrar no seu plano de cuidado e se é indicado para o seu objetivo.</p><a href="https://wa.me/5516991998840?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Sonofocus." target="_blank" rel="noopener">Perguntar no WhatsApp →</a></div>
     </div>
   </div>
 </section>
@@ -211,7 +232,7 @@ footer a:hover{color:var(--dourado2)}
       <p class="kicker">Sobre a clínica</p>
       <h2>Um cantinho feito para você <em>se cuidar</em></h2>
       <p class="sub">A clínica nasceu do desejo de realçar a beleza de cada cliente com técnica, carinho e atenção aos detalhes. Aqui, autocuidado não é luxo: é parte da rotina de quem quer se sentir bem consigo mesma.</p>
-      <p class="sub">Além dos tratamentos em cabine, a Thais também desenvolveu a linha facial Ara Skin e criou o Cintra Glow Club, uma experiência exclusiva para transformar o cuidado com a pele e com o corpo em hábito mensal.</p>
+      <p class="sub">A clínica investe em tecnologias atuais, como o aparelho Sonofocus. Além dos tratamentos em cabine, a Thais também desenvolveu a linha facial Ara Skin e criou o Cintra Glow Club, uma experiência exclusiva para transformar o cuidado com a pele e com o corpo em hábito mensal.</p>
       <div class="numeros">
         <div><b>3 mil+</b><span>seguidores no Instagram</span></div>
         <div><b>181</b><span>publicações no perfil</span></div>
@@ -274,7 +295,7 @@ footer a:hover{color:var(--dourado2)}
     <div class="rodape">
       <div>
         <h4>Thais Cintra Estética</h4>
-        <p>Estética avançada em Guariba SP. Tratamentos faciais e corporais, pós operatório, Ultraformer, Lavieen e depilação a laser.</p>
+        <p>Estética avançada em Guariba SP. Tratamentos faciais e corporais, pós operatório, Ultraformer, Lavieen, Sonofocus e depilação a laser.</p>
       </div>
       <div>
         <h4>Contato</h4>
